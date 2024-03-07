@@ -8,10 +8,10 @@ Docker is een platform dat word gebruikt voor het bouwen, delen en uitvoeren van
 Met Docker zijn er veel belangrijke concepten wat ons toelaat om veel verschillende dingen te kunnen doen. Dit is een lijst de meest gebruikte concepten.
 
 * Containers
-* * Soort van geïsoleerde software en data dat het makkelijk maakt om mee te gaan ontwikkelen, testen en produceren.
+> Soort van geïsoleerde software en data dat het makkelijk maakt om mee te gaan ontwikkelen, testen en produceren.
 
 * Images
-* * Dit is een sjabloon dat instructies bevat voor het maken van Docker-containers. Dit bevat alles wat nodig is om een applicatie uit te voeren. Dit zijn eigenlijk de bouwstenen voor containers dat makkelijk kunnen worden gedeeld en hergebruikt.
+> Dit is een sjabloon dat instructies bevat voor het maken van Docker-containers. Dit bevat alles wat nodig is om een applicatie uit te voeren. Dit zijn eigenlijk de bouwstenen voor containers dat makkelijk kunnen worden gedeeld en hergebruikt.
 
 * Dockerfile
-* *  
+>   
