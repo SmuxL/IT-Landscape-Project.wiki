@@ -1,5 +1,5 @@
 ## Inleiding tot Docker
-Docker is een platform dat word gebruikt voor het bouwen, delen en uitvoeren van applicaties. Dit word gedaan in containers. Containers verpakken software en bijbehorende data in geïsoleerde eenheden. Hierdoor kunnen deze applicaties makkelijker gebruikt worden voor ontwikkelen, testen en productie
+Docker is een platform dat word gebruikt voor het bouwen, delen en uitvoeren van applicaties. Dit word gedaan in containers. Containers verpakken software en bijbehorende data in geïsoleerde eenheden. Hierdoor kunnen deze applicaties makkelijker gebruikt worden voor ontwikkelen, testen en productie.
 
 ### Belangrijkste concepten
 Met Docker zijn er veel belangrijke concepten wat ons toelaat om veel verschillende dingen te kunnen doen. Dit is een lijst de meest gebruikte concepten.
