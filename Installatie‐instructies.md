@@ -20,9 +20,9 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >![Terms and service](https://i.imgur.com/7auaVhD.png)
 >8. Nu is Docker Desktop volledig geïnstalleerd. 
 >9. Controleer vervolgens of het correct is geïnstalleerd door een Command Prompt te openen.
->10. Typ **docker --version** en druk op enter. Dit gaat je tonen welke versie van Docker is geïnstalleerd.
+>10. Typ `**docker --version**` en druk op enter. Dit gaat je tonen welke versie van Docker is geïnstalleerd.
 >![Docker version](https://i.imgur.com/zCN0C9c.png)
->11. Typ **docker run hello-world** Dit gaat een testcontainer downloaden waarmee dat je kan controleren of dat Docker correct werkt.
+>11. Typ `**docker run hello-world**` Dit gaat een testcontainer downloaden waarmee dat je kan controleren of dat Docker correct werkt.
 >![Docker run](https://i.imgur.com/INRv2S3.png)
 
  
@@ -38,33 +38,33 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >8. Docker Desktop is nu volledig geïnstalleerd.
 >9. Controleer vervolgens of het correct is geïnstalleerd door een Terminal-venster te openen.
 >10. We gaan kijken welke versie van Docker is geïnstalleerd.
-> * Typ het commando: **docker --version** en druk op enter.
+> * Typ het commando: `**docker --version**` en druk op enter.
 >11. We downloaden een testcontainer om te controleren of Docker correct werkt.
-> * Typ het commando: **docker run hello-world** en druk op enter.
+> * Typ het commando: `**docker run hello-world**` en druk op enter.
 
 
 
 ### Installatie instructie voor Linux met Ubuntu
 >1. We gaan eerst het pakketindex bijwerken.
-> * Gebruik het commando: **sudo apt update**
+> * Gebruik het commando: `**sudo apt update**`
 >2. Installeer vervolgens de pakketten die nodig zijn om repositories met HTTPS te gebruiken.
-> * Gebruik het commando: **sudo apt install apt-transport-https ca-certificates curl software-properties-common**
+> * Gebruik het commando: `**sudo apt install apt-transport-https ca-certificates curl software-properties-common**`
 >3. We voegen Docker's GPG-sleutel toe om de repository's te verifiëren.
-> * Gebruik het commando: **curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
+> * Gebruik het commando: `**curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**`
 >4. Voeg vervolgens Docker repository toe aan je APT-bronnen.
->* Gebruik het commando: **sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"**
+>* Gebruik het commando: `**sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"**`
 >5. Werk je pakketindex opnieuw bij zodat Docker aan je APT word toegevoegd.
-> * Gebruik het commando: **sudo apt update**
+> * Gebruik het commando: `**sudo apt update**`
 >6. Controleer of dat je gebruik maakt van je Docker repositories en niet van je Ubuntu repositories.
-> * Gebruik het commando: **apt-cache policy docker-ce**
+> * Gebruik het commando: `**apt-cache policy docker-ce**`
 >7. Vervolgens ga je Docker Engine installeren.
-> * Gebruik het commando: **sudo apt install docker-ce**
+> * Gebruik het commando: `**sudo apt install docker-ce**`
 >8. Nu gaan we Docker starten en ervoor zorgen dat het automatisch start bij het opstarten van het systeem.
->* Gebruik de commando's: **sudo systemctl start docker** en **sydo systemctl enable docker**
+>* Gebruik de commando's: `**sudo systemctl start docker** en **sydo systemctl enable docker**`
 >9. Docker is nu volledig geïnstalleerd.
 >10. Controleer vervolgens of het correct is geïnstalleerd.
 >11. We gaan de versie van Docker controleren.
-> * Gebruik het commando: **docker --version**
+> * Gebruik het commando: `**docker --version**`
 >12. We downloaden een testcontainer om te controleren of Docker correct werkt.
-> * Gebruik het commando **sudo docker run hello-world**
+> * Gebruik het commando `**sudo docker run hello-world**`
 
