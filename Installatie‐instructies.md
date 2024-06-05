@@ -16,13 +16,17 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >![Configuratie pannel](https://i.imgur.com/aMo7xV7.png)
 >6. Na de installatie komt dit venster tevoorschijn. Duw op de **Close and Restart** knop.
 >![Close & restart](https://i.imgur.com/ksFkvAK.png)
->7. Nadat je computer opnieuw is opgestart. Gaat er een venster tevoorschijn komen. Klik vervolgens op **Accept**.
+>7. Nadat je computer opnieuw is opgestart. Gaat er een **Service agreement** venster tevoorschijn komen. Klik vervolgens op **Accept**.
 >![Terms and service](https://i.imgur.com/7auaVhD.png)
 >8. Nu is Docker Desktop volledig geïnstalleerd. 
  
 
 ### Installatie instructie voor macOS
 >1. Download Docker Desktop via [deze link](https://desktop.docker.com/mac/main/arm64/Docker.dmg?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module).
+>2. Dubbelklik op het gedownloade Docker DMG bestand.
+>3. Sleep het Docker icoon naar de **Applicatie** folder.
+>4. Dubbel klik op het Docker icoon in de **Applicatie** folder.
+>5. 
 
 
 ### Installatie instructie voor Linux
