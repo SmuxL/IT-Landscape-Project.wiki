@@ -11,6 +11,8 @@ Met Docker zijn er veel belangrijke concepten wat ons toelaat om veel verschille
 
 * Images
 > Dit is een sjabloon dat instructies bevat voor het maken van Docker-containers. Dit bevat alles wat nodig is om een applicatie uit te voeren. Dit zijn eigenlijk de bouwstenen voor containers dat makkelijk kunnen worden gedeeld en hergebruikt.
+>
+![Foto Images](https://i.imgur.com/8vaxtkA.png)
 
 * Dockerfile
 > Dit is een tekstbestand waar dat de stappen worden uitgelegd om een Docker-image te maken. Dit houd dingen in zoals: het installeren van software, kopiëren van bestanden, instellen van variabelen, ... . Aan de hand van Dockerfiles maakt het maken, repliceren en automatiseren van images gemakkelijk.
