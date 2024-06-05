@@ -15,5 +15,3 @@ Met Docker zijn er veel belangrijke concepten wat ons toelaat om veel verschille
 
 * Docker Hub
 > Dit is een platform waar dan verschillende gebruikers hun Docker-images kunnen delen. Je kan hier verschillende soorten van images vinden die dat door mensen worden gedeeld. Docker hub is handig voor het beheren en delen van repositories.
-
-### Installatie instructies
