@@ -6,6 +6,7 @@ Met Docker zijn er veel belangrijke concepten wat ons toelaat om veel verschille
 
 * Containers
 > Soort van geïsoleerde software en data dat het makkelijk maakt om mee te gaan ontwikkelen, testen en produceren.
+>
 ![Foto Containers](https://i.imgur.com/e9lJjVI.png)
 
 * Images
