@@ -4,6 +4,8 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 * macOS
 * Linux
 
+***
+
 ### Installatie instructie voor Windows
 >1. Download Docker Desktop via [deze link](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe).
 >2. Dubbelklik op de Docker Desktop Installer
@@ -26,6 +28,8 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >![Docker run](https://i.imgur.com/INRv2S3.png)
 
  
+***
+
 
 ### Installatie instructie voor macOS
 >1. Download Docker Desktop via [deze link](https://desktop.docker.com/mac/main/arm64/Docker.dmg?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module).
@@ -42,6 +46,8 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >11. We downloaden een testcontainer om te controleren of Docker correct werkt.
 > * Typ het commando: `**docker run hello-world**` en druk op enter.
 
+
+***
 
 
 ### Installatie instructie voor Linux met Ubuntu
