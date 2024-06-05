@@ -37,8 +37,10 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >7. Klik op de **Finish** knop.
 >8. Docker Desktop is nu volledig geïnstalleerd.
 >9. Controleer vervolgens of het correct is geïnstalleerd door een Terminal-venster te openen.
->10. Typ **docker --version** en druk op enter. Dit gaat je tonen welke versie van Docker is geïnstalleerd.
->11. Typ **docker run hello-world** en druk op enter. Dit gaat een testcontainer downloaden waarmee dat je kan controleren of dat Docker correct werkt.
+>10. We gaan kijken welke versie van Docker is geïnstalleerd.
+> * Typ het commando: **docker --version** en druk op enter.
+>11. We downloaden een testcontainer om te controleren of Docker correct werkt.
+> * Typ het commando: **docker run hello-world** en druk op enter.
 
 
 
