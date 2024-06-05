@@ -4,6 +4,6 @@
 
 # [Basiscommando's](https://github.com/SmuxL/IT-Landscape-Project/wiki/Basiscommando's)
 
-# [Dockerfile](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
+# [Dockerfile](https://github.com/SmuxL/IT-Landscape-Project/wiki/Dockerfile)
 
 # [Docker Compose](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
