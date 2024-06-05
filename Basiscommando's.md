@@ -1,4 +1,4 @@
-## Overzicht voor wat basiscommando's voor Docker.
+## Overzicht van wat basiscommando's voor Docker.
 
 ### Docker run
 
