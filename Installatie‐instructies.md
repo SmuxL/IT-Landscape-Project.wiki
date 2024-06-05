@@ -43,5 +43,14 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 
 
 ### Installatie instructie voor Linux met Ubuntu
->1. We gaan eerst de pakketindex bijwerken.
->![Bijwerken](https://i.imgur.com/e8dthQI.png)
+>1. We gaan eerst het pakketindex bijwerken.
+> Gebruik het commando **sudo apt update**
+>2. Installeer vervolgens de pakketten die nodig zijn om repositories over HTTPS te gebruiken.
+> Gebruik het commando **sudo apt install apt-transport-https ca-certificates curl software-properties-common
+**
+>3. We voegen Docker's GPG-sleutel toe om de repository's te verifiëren.
+> Gebruik het commando **curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+**
+>4. Voeg vervolgens Docker repository toe aan je APT-bronnen.
+Gebruik het commando **sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+**
