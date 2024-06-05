@@ -6,6 +6,7 @@ Met Docker zijn er veel belangrijke concepten wat ons toelaat om veel verschille
 
 * Containers
 > Soort van geïsoleerde software en data dat het makkelijk maakt om mee te gaan ontwikkelen, testen en produceren.
+![Foto Containers](https://imgur.com/a/GbLrSDS)
 
 * Images
 > Dit is een sjabloon dat instructies bevat voor het maken van Docker-containers. Dit bevat alles wat nodig is om een applicatie uit te voeren. Dit zijn eigenlijk de bouwstenen voor containers dat makkelijk kunnen worden gedeeld en hergebruikt.
