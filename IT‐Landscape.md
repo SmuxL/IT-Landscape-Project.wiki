@@ -4,7 +4,7 @@ Docker is een platform dat word gebruikt voor het bouwen, delen en uitvoeren van
 # [CMS](https://github.com/SmuxL/IT-Landscape-Project/wiki/CMS)
 ddd
 
-# [Databanken]()
+# [Databanken](https://github.com/SmuxL/IT-Landscape-Project/wiki/Databanken)
 ddd
 
 # [CI/CD]()
