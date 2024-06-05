@@ -1,4 +1,4 @@
-# [Inleading tot Docker](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
+# [Inleiding tot Docker](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
 
 # [Installatie-instructies](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
 
