@@ -5,6 +5,7 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 * Linux
 
 ### Installatie instructie voor Windows
+####Stap 1
 
 
 ### Installatie instructie voor macOS
