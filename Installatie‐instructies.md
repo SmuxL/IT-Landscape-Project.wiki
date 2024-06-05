@@ -14,7 +14,8 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >![Installer](https://i.imgur.com/LQ8uJwQ.png)
 >5. Bij het configuratie venster klik op de **Use WSL 2 instead of Hyper-V (recommended)** knop. (Als je systeem niet goed genoeg is voor WSL 2 dan krijg je deze optie niet).
 >![Configuratie pannel](https://i.imgur.com/aMo7xV7.png)
->6. Na de installatie komt dit venster tevoorschijn. Duw op de **Close and Restart** knop. Dit gaat je computer opnieuw doen opstarten.
+>6. Na de installatie komt dit venster tevoorschijn. Duw op de **Close and Restart** knop.
+>Dit gaat je computer opnieuw doen opstarten.
 >![Close & restart](https://i.imgur.com/ksFkvAK.png)
  
 
