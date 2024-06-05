@@ -2,4 +2,4 @@
 
 # [Opstart instructies](https://github.com/SmuxL/IT-Landscape-Project/wiki/Opstart-Instructies)
 
-# [CV Pagina](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
+# [CV Pagina](https://github.com/SmuxL/IT-Landscape-Project/wiki/CV-Pagina)
