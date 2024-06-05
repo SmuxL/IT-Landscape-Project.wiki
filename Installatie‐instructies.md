@@ -6,6 +6,8 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 
 ### Installatie instructie voor Windows
 1)
+2)
+3)
 
 
 
