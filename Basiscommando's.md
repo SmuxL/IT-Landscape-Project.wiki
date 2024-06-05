@@ -4,7 +4,7 @@
 Dit is een van de meest gebruikte Docker commando's. Met deze commando kan je containers maken en starten. Het biedt veel opties aan om je container te configureren exact naar hoe je dat wilt. 
 
 **Basis syntax**
-`docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
+>**`docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`**
 
 > Options
 > * Dit is een optionele parameter waar dat je het gedrag van je container mee kan specifiëren.
@@ -20,11 +20,20 @@ Dit is een van de meest gebruikte Docker commando's. Met deze commando kan je co
 
 ![Docker run ](https://i.imgur.com/M9pw6Vm.png)
 
+***
+
 ### `Docker build`
 TEKST
 
 **Basis syntax**
+>**`docker build [OPTIONS] PATH | URL | -`**
+
+***
 
 ### `Docker ps`
 
+***
+
 ### `Docker images`
+
+***
