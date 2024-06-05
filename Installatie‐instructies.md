@@ -22,6 +22,7 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
  
 
 ### Installatie instructie voor macOS
+>1. Download Docker Desktop via [deze link](https://desktop.docker.com/mac/main/arm64/Docker.dmg?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module).
 
 
 ### Installatie instructie voor Linux
