@@ -42,4 +42,4 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 
 
 
-### Installatie instructie voor Linux
+### Installatie instructie voor Linux met Ubuntu
