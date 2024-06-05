@@ -6,4 +6,4 @@
 
 # [Dockerfile](https://github.com/SmuxL/IT-Landscape-Project/wiki/Dockerfile)
 
-# [Docker Compose](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
+# [Docker Compose](https://github.com/SmuxL/IT-Landscape-Project/wiki/Docker-Compose)
