@@ -2,7 +2,7 @@
 
 # [Installatie-instructies](https://github.com/SmuxL/IT-Landscape-Project/wiki/Installatie%E2%80%90instructies)
 
-# [Basiscommando's](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
+# [Basiscommando's](https://github.com/SmuxL/IT-Landscape-Project/wiki/Basiscommando's)
 
 # [Dockerfile](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
 
