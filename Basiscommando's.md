@@ -70,4 +70,6 @@ TEKST
 > ****:Tag****
 > * Bij deze parameter geef je de versie of specifieke variant van de Docker Image mee.
 
+![Docker ps](https://i.imgur.com/1abBlnD.png)
+
 ***
