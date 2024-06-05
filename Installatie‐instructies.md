@@ -7,6 +7,7 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 ### Installatie instructie voor Windows
 >1. Download Docker Desktop via [deze link](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe).
 >2. Dubbelklik op de Docker Desktop Installer
+>![Foto Desktop Installer](https://i.imgur.com/AIaqPEd.png)
 >3.
 
 
