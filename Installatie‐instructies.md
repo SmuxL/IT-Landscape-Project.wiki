@@ -22,7 +22,7 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >9. Controleer vervolgens of het correct is geïnstalleerd door een Command Prompt te openen.
 >10. Typ **docker --version** en druk op enter. Dit gaat je tonen welke versie van Docker is geïnstalleerd.
 >![Docker version](https://i.imgur.com/O6ptbQF.png)
-11. Typ **docker run hello-world** Dit gaat een testcontainer downloaden waarmee dat je kan controleren of dat Docker correct werkt.
+>11. Typ **docker run hello-world** Dit gaat een testcontainer downloaden waarmee dat je kan controleren of dat Docker correct werkt.
 >![Docker run](https://i.imgur.com/INRv2S3.png)
 
  
