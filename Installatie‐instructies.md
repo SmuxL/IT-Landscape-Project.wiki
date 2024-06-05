@@ -43,3 +43,5 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 
 
 ### Installatie instructie voor Linux met Ubuntu
+>1. We gaan eerst de pakketindex bijwerken.
+>![Bijwerken](https://i.imgur.com/e8dthQI.png)
