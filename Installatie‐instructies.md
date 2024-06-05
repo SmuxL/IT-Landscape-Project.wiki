@@ -10,9 +10,10 @@ Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op v
 >![Foto Desktop Installer](https://i.imgur.com/AIaqPEd.png)
 >3. Het vraagt of je wilt dat deze applicatie wijzigingen mag maken in je apparaat. Duw vervolgens op **"Ja"**
 >![Installatie ja](https://i.imgur.com/JUgX5ZC.png)
-
-
-
+>4. Nu gaat het Docker Desktop installeren.
+>!![Installer](https://imgur.com/a/pqWkbHr)
+>5. Bij het configuratie venster klik op de **Use WSL 2 instead of Hyper-V (recommended)** knop. (Als je systeem niet goed genoeg is voor WSL 2 dan krijg je deze optie niet)
+ 
 
 ### Installatie instructie voor macOS
 
