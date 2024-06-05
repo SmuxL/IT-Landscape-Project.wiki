@@ -1,4 +1,4 @@
-## Instructies voor het installeren van Docker op verschillende besturingssystemen.
+# Instructies voor het installeren van Docker op verschillende besturingssystemen.
 Hier gaan we je stap voor stap uitleggen hoe dat je Docker moet installeren op verschillende besturingssystemen. De besturingssystemen die dat we gaan overlopen zijn:
 * Windows
 * macOS
