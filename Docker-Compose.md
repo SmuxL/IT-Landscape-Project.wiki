@@ -18,6 +18,6 @@ Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een
 >Hier gaan we geven welke versie Docker Compose bestand dat we gaan gebruiken.
 
 * **`Services`**
->
+>d
 
 ***
