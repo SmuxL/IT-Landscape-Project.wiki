@@ -15,8 +15,9 @@ Door het gebruiken van een **YAML-configuratiebestand** waar dat alle netwerken,
 ![Docker compose bestand](https://i.imgur.com/AZG4jeK.png)
 
 * **`Version`**
-Hier gaan we geven welke versie Docker Compose bestand dat we gaan gebruiken.
+>Hier gaan we geven welke versie Docker Compose bestand dat we gaan gebruiken.
 
 * **`Services`**
+>
 
 ***
