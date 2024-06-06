@@ -7,7 +7,7 @@ Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een
 
 ***
 ## Hoe word Docker Compose gebruikt om meerde Docker-containers te beheren?
-Door het gebruiken van een **YAML-configuratiebestand** waar dat alle netwerken, volumes en diensten worden gedefinieerd. Met dit configuratiebestand kan Docker Compose het uitlezen en kan je via het opdracht pompt commando's uitvoeren. Commando's zoals `docker-compose up`. Dit commando maakt de containers aan als ze nog niet gemaakt zijn en start ze op.
+>Door het gebruiken van een **YAML-configuratiebestand** waar dat alle netwerken, volumes en diensten worden gedefinieerd. Met dit configuratiebestand kan Docker Compose het uitlezen en kan je via het opdracht pompt commando's uitvoeren. Commando's zoals `docker-compose up`. Dit commando maakt de containers aan als ze nog niet gemaakt zijn en start ze op.
 
 
 ***
