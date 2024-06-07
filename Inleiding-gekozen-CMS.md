@@ -13,6 +13,9 @@
 
 ## Belangrijkste concepten van WordPress
 Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
+* ### Editors
+
+* ### Programmeertalen
 
 
 ***
