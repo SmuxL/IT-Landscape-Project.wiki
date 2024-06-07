@@ -18,6 +18,12 @@ Voorbeeld van een eenvoudig docker-compose.yml-bestand voor het opzetten van een
 >Hier gaan we geven welke versie Docker Compose bestand dat we gaan gebruiken.
 
 * **`Services`**
->d
+>Hier definieer je de containers die dat deel uitmaken van je omgeving.
+
+* **`Web`**
+>Hier definieer je welke soort webserver je wilt en op welke localhost poort je dit wilt draaien.
+
+* **`Db`**
+>Hier definieer je welke soort database je gaat gebruiken en definieer je de user en wachtwoord.
 
 ***
