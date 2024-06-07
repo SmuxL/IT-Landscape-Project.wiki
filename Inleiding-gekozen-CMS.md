@@ -1,6 +1,3 @@
-Korte uitleg over welk CMS je gekozen hebt, en waarom.
-Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
-
 ## Welke CMS heb ik gekozen en waarom?
 > Ik heb gekozen voor het CMS WordPress. Ik heb dit gekozen omdat dit het enige CMS is waar dat ik al ooit van had gehoord. Het is mij verteld geweest dat het maken van een soort website redelijk makkelijk is met WordPress. Het heeft opzich zelf al een hele grote naam voor zichzelf gemaakt.
 
@@ -15,7 +12,7 @@ Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeert
 
 
 ## Belangrijkste concepten van WordPress
-
+Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 
 
 ***
