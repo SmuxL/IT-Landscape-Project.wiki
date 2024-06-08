@@ -2,12 +2,14 @@
 > Ik heb gekozen voor het CMS WordPress. Ik heb dit gekozen omdat dit het enige CMS is waar dat ik al ooit van had gehoord. Het is mij verteld geweest dat het maken van een soort website redelijk makkelijk is met WordPress. Het heeft opzich zelf al een hele grote naam voor zichzelf gemaakt.
 
 ***
-## Andere populaire CMS.
+## Meer bekende CMS.
 > * Joomla
 > * Drupal
 > * Magento
-> * Wordpress
 > * Wix
+
+
+***
 
 ## Wat is WordPress?
 > WordPress is een van de meest gebruikte CMS in de wereld. Het word gebruikt om makkelijk websites te maken zoals blogs of websites voor bedrijven. Het is een open-source systeem waardoor dat je aan het systeem je eigen aanpassingen kunt doen. Het is een systeem dat makkelijk te gebruiken is voor beginners met geen kennis van coderen om snel een website te bouwen. Met de wijde variatie van plugins en thema's kan je makkelijk de functionaliteit en de verschijning van je website aanpassen. 
