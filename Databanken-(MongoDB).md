@@ -12,4 +12,4 @@
 
 
 ***
-## Stap voor stap het opzetten en beheren van een MongoDB met Docker Compose
+## Stap voor stap het opzetten en beheren van een MongoDB met Docker Compose.
