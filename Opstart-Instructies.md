@@ -1,5 +1,3 @@
-Stapsgewijze instructies voor het opstarten van jouw gekozen CMS via Docker.
-Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 ## Stap voor stap van het opstarten van WordPress via Docker
 ### 1. Zorg dat Docker en Visual Studio Code is geïnstalleerd. 
 > Je hebt Docker en Visual Studio Code nodig om jouw project te kunnen opstarten met je CMS. Zorg dat Docker en Visual Studio Code is geïnstalleerd. Als dit al is geïnstalleerd check dan nog even of dat Docker is geupdate naar de laatste versie.
@@ -57,7 +55,7 @@ Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij
 
 ***
 ## Waar kan je hulp vinden als je problemen ondervindt bij het opstartproces?
-
+Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
 
 
 ***
