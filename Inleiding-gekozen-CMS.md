@@ -14,9 +14,20 @@
 ## Belangrijkste concepten van WordPress
 Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 * ### Editors
+* Classic Editor
+> Dit is een tekst gebaseerd interface zoals Word. Dit werd vooral gebruikt voor de WordPress 5.0 versie.
+
+* Block Editor van Gutenberg
+> Een blok systeem dat word gebruikt voor het rangschikken van inhoud. Dit is een blok systeem dat word gebruik voor het makkelijk rangschikken van inhoud. Elk individueel stukje inhoud word afzonderlijk gezet in een blok zoals video's, afbeeldingen en zo voort. Deze editor wordt vooral gebruikt na de WordPress 5.0 versie.
+
 
 * ### Programmeertalen
-
+> * JavaScript
+> * MySQL
+> * REST API
+> * HTML
+> * CSS
+> * PHP
 
 ***
 ## Welke populaire websites maken ook gebruik van WordPress
