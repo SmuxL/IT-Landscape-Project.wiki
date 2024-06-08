@@ -12,7 +12,6 @@
 
 
 ## Belangrijkste concepten van WordPress.
-Belangrijkste concepten van jouw CMS, zoals editors, achterliggende programmeertaal, populaire websites die het CMS gebruiken.
 * ### Editors
 * Classic Editor
 > Dit is een tekst gebaseerd interface zoals Word. Dit werd vooral gebruikt voor de WordPress 5.0 versie.
