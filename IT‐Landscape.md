@@ -1,6 +1,5 @@
 # [Collaboratie Tools](https://github.com/SmuxL/IT-Landscape-Project/wiki/Collaboratie-Tools)
-Docker is een platform dat word gebruikt voor het bouwen, delen en uitvoeren van applicaties. Dit word gedaan in containers. Containers verpakken software en bijbehorende data in geïsoleerde eenheden. Hierdoor kunnen deze applicaties makkelijker gebruikt worden voor ontwikkelen, testen en productie.
-?????? CHANGE
+Docker is een computerprogramma dat bestandsystemen gaat virtualiseren. Het maakt gebruik van Docker Images voor het bouwen van Docker Containers. Docker Containers worden gebruikt om applicaties voor het ontwikkelen van projecten makkelijker te maken. Docker maakt het in het algemeen makkelijker om applicaties te bouwen, delen en uitvoeren.
 
 # [CMS](https://github.com/SmuxL/IT-Landscape-Project/wiki/CMS)
 Een CMS (Content Management Systeem) 
