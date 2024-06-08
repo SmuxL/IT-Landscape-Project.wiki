@@ -55,7 +55,10 @@
 
 ***
 ## Waar kan je hulp vinden als je problemen ondervindt bij het opstartproces?
-Verwijzing naar bronnen waar je hulp kan vinden als ze problemen ondervinden bij het opstartproces.
-
+> * [Dev.to](https://dev.to/lampewebdev/how-to-get-wordpress-running-with-docker-4mg6)
+> * [Hostinger](https://www.hostinger.com/tutorials/run-docker-wordpress)
+> * [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose)
+> * [UpCloud](https://upcloud.com/resources/tutorials/wordpress-with-docker)
+> * [Traversy Media - Youtube](https://www.youtube.com/watch?v=pYhLEV-sRpY&ab_channel=TraversyMedia)
 
 ***
