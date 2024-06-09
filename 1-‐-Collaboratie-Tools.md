@@ -1,9 +1,9 @@
-# [Inleiding tot Docker](https://github.com/SmuxL/IT-Landscape-Project/wiki/Inleiding-tot-Docker)
+# [Inleiding tot Docker](https://github.com/SmuxL/IT-Landscape-Project/wiki/1.1-%E2%80%90-Inleiding-tot-Docker)
 
-# [Installatie-instructies](https://github.com/SmuxL/IT-Landscape-Project/wiki/Installatie%E2%80%90instructies)
+# [Installatie-instructies](https://github.com/SmuxL/IT-Landscape-Project/wiki/1.2-%E2%80%90-Installatie%E2%80%90instructies)
 
-# [Basiscommando's](https://github.com/SmuxL/IT-Landscape-Project/wiki/Basiscommando's)
+# [Basiscommando's](https://github.com/SmuxL/IT-Landscape-Project/wiki/1.3-%E2%80%90-Basiscommando's)
 
-# [Dockerfile](https://github.com/SmuxL/IT-Landscape-Project/wiki/Docker%E2%80%90file)
+# [Dockerfile](https://github.com/SmuxL/IT-Landscape-Project/wiki/1.4-%E2%80%90-Docker%E2%80%90file)
 
-# [Docker Compose](https://github.com/SmuxL/IT-Landscape-Project/wiki/Docker-Compose)
+# [Docker Compose](https://github.com/SmuxL/IT-Landscape-Project/wiki/1.5-%E2%80%90-Docker-Compose)
